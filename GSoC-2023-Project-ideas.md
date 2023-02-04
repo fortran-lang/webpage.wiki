@@ -107,7 +107,7 @@ __Mentors:__
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
 
-### Source Code Distribution with Foreign Build Systems (fpm)
+## Source Code Distribution with Foreign Build Systems (fpm)
 
 The aim of this project is to enable fpm to create source code distributions of itself that can be bootstrapped without fpm.
 Desired features include:
