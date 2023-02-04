@@ -1,5 +1,3 @@
-# GSoC 2023 prospective mentors
-
 * Ondřej Čertík ([Github](https://github.com/certik)) ([Email](mailto:ondrej@certik.us))
 * Milan Curcic ([Github](https://github.com/milancurcic)) ([Email](mailto:milancurcic@hey.com))
 * Sebastian Ehlert ([Github](https://github.com/awvwgk)) ([Email](mailto:awvwgk@gmail.com))
