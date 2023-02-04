@@ -1,5 +1,3 @@
-# Introduction
-
 Welcome to the Fortran-Lang ideas page for contributors applying for Google Summer of Code (GSoC).
 If you are interested in applying for GSoC, see the
 [Contributor Instructions](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2023-Contributor-Instructions)
@@ -19,9 +17,7 @@ If you have your own project idea that is not listed here, let us know.
 
 Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2023-Mentors)
 
-## Project ideas
-
-### Version Constraint Resolution (fpm)
+## Version Constraint Resolution (fpm)
 
 The current decentralized package system in fpm allows dependencies to be fetched via a git repository URL. As part of this, a git tag or commit can be given to require a specific version of a dependency. There is however no way of specifying version compatibility requirements (_e.g._ `>= 1.0.0, <2.0.0`) and no way to resolve such requirements across a dependency tree.
 
@@ -51,7 +47,7 @@ __Mentors:__
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
-### Local Package Repository (fpm)
+## Local Package Repository (fpm)
 
 Fpm currently supports decentralized package dependencies whereby dependencies are specified without a central registry.
 A long-term goal for Fortran-Lang is to host a community-supported registry of fpm packages and for fpm to support interfacing with this and other registries to simplify dependency management.
@@ -82,7 +78,7 @@ Laurence Kedward ([@lkedward](https://github.com/lkedward)),
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
 Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
-### Extended Testing Support (fpm)
+## Extended Testing Support (fpm)
 
 The aim of this project is to create a manifest specification to provide defaults to executable targets in fpm projects.
 Information can be passed as environment variables, command-line arguments or as a runner.
@@ -135,7 +131,7 @@ __Mentors:__
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
 Laurence Kedward ([@lkedward](https://github.com/lkedward))
 
-### Standard Conformance Suite
+## Standard Conformance Suite
 
 Fortran compilers' support for ISO Fortran standards generally lag the publication of the standard by
 several years or longer.  Fortran consultants Ian Chivers and Jane Sleightholme periodically publish
@@ -164,7 +160,7 @@ Damian Rouson ([@rouson](https://github.com/rouson)),
 Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
 Ondřej Čertík ([@certik](https://github.com/certik))
 
-### Support for C++ (fpm)
+## Support for C++ (fpm)
 
 Enabling fpm to compile C++ projects would make a whole number of projects available in the Fortran ecosystems, most importantly the LFortran compiler and its AST parser.
 This requires fpm to handle C++ headers and modules (source scanner) and being able to link Fortran and C++ correctly into executables.
@@ -179,7 +175,7 @@ __Mentors:__
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
 Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/))
 
-### Parallel builds (fpm)
+## Parallel builds (fpm)
 
 Currently, `fpm` builds Fortran packages serially: one file at a time.
 Because `fpm` is written in Fortran, however, independent branches of the file dependency tree could be built parallel using Fortran's native parallel programming features, which are usually referred to as [Coarray Fortran](https://www.youtube.com/watch?v=01-ez4v4YPc).
