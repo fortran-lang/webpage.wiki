@@ -251,7 +251,7 @@ Ondřej Čertík ([@certik](https://github.com/certik)),
 Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/)),
 Jeremie Vandenplas ([@jvdp1](https://github.com/jvdp1))
 
-## Faster string to real conversion (stdlib)
+## Faster string to number conversion (stdlib)
 
 This project would implement a library or a module for stdlib for fast number parsing in Fortran.
 It could involve:
@@ -270,6 +270,8 @@ __Skills preferred:__ Fortran and C programming, understanding of floating-point
 __Difficulty:__ advanced, 350 hours
 
 __Mentors:__
+Jose Alves,
+Carl Burkert ([@carltoffel](https://github.com/carltoffel))
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
 Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/)
 
