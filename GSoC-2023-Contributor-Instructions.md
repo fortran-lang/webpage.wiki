@@ -45,7 +45,7 @@ Submit at least one pull request into any of the following repositories:
 
 * [fpm](https://github.com/fortran-lang/fpm)
 * [stdlib](https://github.com/fortran-lang/stdlib)
-* [LFortran](https://gitlab.com/lfortran/lfortran)
+* [LFortran](https://github.com/lfortran/lfortran)
 * [fftpack](https://github.com/fortran-lang/fftpack)
 * [minpack](https://github.com/fortran-lang/minpack)
 * [test-drive](https://github.com/fortran-lang/test-drive)
