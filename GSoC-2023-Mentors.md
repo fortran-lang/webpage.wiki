@@ -1,4 +1,4 @@
-* Jose Alves ([Email](mailto:alves.z@gmail.com))
+* Jose Alves  ([GitHub](https://github.com/jalvesz)) ([Email](mailto:alves.z@gmail.com))
 * Carl Burkert ([GitHub](https://github.com/carltoffel)) ([Email](mailto:carl.burkert@posteo.de))
 * Ondřej Čertík ([Github](https://github.com/certik)) ([Email](mailto:ondrej@certik.us))
 * Milan Curcic ([Github](https://github.com/milancurcic)) ([Email](mailto:milancurcic@hey.com))
