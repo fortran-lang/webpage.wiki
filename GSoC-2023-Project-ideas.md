@@ -234,11 +234,9 @@ __Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 Implementing a standardized API for procedures to handle (COO and CSR) sparse matrices.
 Both non-OO low-level API and OO API should be implemented.
 
-__Related issue__:
-- [#38](https://github.com/fortran-lang/stdlib/issues/38)
+__Related issue__: [#38](https://github.com/fortran-lang/stdlib/issues/38)
 
-__WIP implementation__:
-- [#189](https://github.com/fortran-lang/stdlib/pull/189)
+__WIP implementation__: [#189](https://github.com/fortran-lang/stdlib/pull/189)
 
 __Expected outcomes:__ Implemented sparse matrix functionality in the `stdlib_linalg` module
 
@@ -261,7 +259,9 @@ It could involve:
 * Explore ways to improve robustness and efficiency, e.g. error handling.
 * Testing and benchmarking across compiler vendors, operating systems, and CPU architectures.
 
-Relevant thread on Fortran Discrouse: [Faster string to double](https://fortran-lang.discourse.group/t/faster-string-to-double/2208)
+__Relevant thread on Fortran Discrouse__: [Faster string to double](https://fortran-lang.discourse.group/t/faster-string-to-double/2208)
+
+__WIP implementation:__ [Fortran-String-to-Num](https://github.com/jalvesz/Fortran-String-to-Num)
 
 __Expected outcomes:__ Implement a standalone library or a stdlib module for fast string to real conversion
 
@@ -270,10 +270,10 @@ __Skills preferred:__ Fortran and C programming, understanding of floating-point
 __Difficulty:__ advanced, 350 hours
 
 __Mentors:__
-Jose Alves,
+Jose Alves ([@jalvesz](https://github.com/jalvesz))),
 Carl Burkert ([@carltoffel](https://github.com/carltoffel))
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
-Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/)
+Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/))
 
 ## Compile stdlib, fpm, and other Fortran-lang projects (LFortran)
 
