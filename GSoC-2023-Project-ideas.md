@@ -333,6 +333,10 @@ __Difficulty:__ intermediate, 350 hours
 
 __Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
 
+## Other LFortran ideas
+
+See LFortran's ideas list for more ideas for GSoC projects: https://github.com/lfortran/lfortran/wiki/GSoC-2023-Ideas
+
 ## Coarray Fortran Framework of Efficient Interfaces to Network Environments ([Caffeine](https://github.com/berkeleylab/caffeine))
 
 This project would add support for grouping images (parallel processes) into teams that allow submodes to execute independently.
