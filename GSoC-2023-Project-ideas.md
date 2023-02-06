@@ -348,25 +348,6 @@ __Difficulty:__ intermediate, 175 hours
 
 __Mentors:__ Damian Rouson ([@rouson](https://github.com/rouson))
 
-## Build or embed online playground for fortran-lang.org
-
-An online (in-browser) Fortran playground on the landing page of fortran-lang.org
-would allow visitors to try out Fortran immediately, without having to install
-the compiler locally.
-There are different possible approaches:
-* Send source code to a server that compiles and runs the code and returns the output
-* Compile and run a subset of Fortran in the browser via Webassembly and Emscripten
-* Embed a reduced version of an LFortran Jupyter notebook
-* Embed an existing playground like Repl.it or Compiler Explorer
-
-__Expected outcomes:__ fortran-lang.org landing page has a working interactive playground.
-
-__Skills preferred:__ HTML, CSS, JavaScript
-
-__Difficulty:__ intermediate, 175 hours
-
-__Mentors:__ Milan Curcic ([@milancurcic](https://github.com/milancurcic))
-
 ## Get fortran-lang/minpack to be used in SciPy
 
 [fortran-lang/minpack #14](https://github.com/fortran-lang/minpack/issues/14)
