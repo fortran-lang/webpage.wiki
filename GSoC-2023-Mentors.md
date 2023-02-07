@@ -3,6 +3,7 @@
 * Ondřej Čertík ([Github](https://github.com/certik)) ([Email](mailto:ondrej@certik.us))
 * Milan Curcic ([Github](https://github.com/milancurcic)) ([Email](mailto:milancurcic@hey.com))
 * Sebastian Ehlert ([Github](https://github.com/awvwgk)) ([Email](mailto:awvwgk@gmail.com))
+* Philipp Engel ([GitHub](https://github.com/interkosmos)) ([Email](mailto:pengel@hs-nb.de))
 * Rohit Goswami ([GitHub](https://github.com/HaoZeke)) ([Email](mailto:rgoswami@quansight.com))
 * Laurence Kedward ([Github](https://github.com/lkedward)) ([Email](mailto:laurence.kedward@bristol.ac.uk))
 * Arjen Markus ([Github](https://github.com/arjenmarkus)) ([Email](mailto:arjen.markus895@gmail.com))
