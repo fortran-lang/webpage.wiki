@@ -386,7 +386,7 @@ __Difficulty:__ intermediate, 350 hours
 
 __Mentors:__
 Philipp Engel ([@interkosmos](https://github.com/interkosmos)),
-Milan Curcic ([@awvwgk](https://github.com/milancurcic))
+Milan Curcic ([@milancurcic](https://github.com/milancurcic))
 
 ## Optimizers in a deep learning framework
 
@@ -395,7 +395,7 @@ Currently, neural-fortran is capable of training and inference of dense (fully c
 and convolutional neural networks using stochastic and mini-batch gradient descent optimizers.
 However, more versatile training and learning from a broader range of problems and datasets
 require other optimization algorithms such as RMSprop, Adam, and similar
-(e.g. see [Keras optimizers](https://github.com/modern-fortran/neural-fortran)).
+(e.g. see [Keras optimizers](https://keras.io/api/optimizers/)).
 In this project, the contributor would implement, document, and test several most commonly
 used optimizers.
 The outcome of this project would be much broader applicability of neural-fortran.
