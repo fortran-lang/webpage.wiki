@@ -366,3 +366,46 @@ __Skills preferred:__ Fortran-C interop, Python
 __Difficulty:__ easy, 175 hours
 
 __Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
+
+## High-level HTTP client library
+
+In this project, the contributor would work toward implementing a high-level library for HTTP requests,
+similar to the Python [requests](https://requests.readthedocs.io/en/latest/) library.
+The library would allow Fortran programmers to make all [standard HTTP request methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
+(`GET`, `HEAD`, `POST`, `PUT`, `DELETE`, `CONNECT`, `OPTIONS`, `TRACE`, and `PATCH`).
+This project can use [fortran-curl](https://github.com/interkosmos/fortran-curl), a set of Fortran bindings to libcurl,
+under the hood or as a starting point.
+The outcome of this project is that consuming HTTP web services from Fortran applications
+would become significantly easier than ever before.
+
+__Expected outcomes:__ Implemented a minimal but working capability to make HTTP requests from Fortran and parse data from response body and headers
+
+__Skills preferred:__ Fortran and C
+
+__Difficulty:__ intermediate, 350 hours
+
+__Mentors:__
+Philipp Engel ([@interkosmos](https://github.com/interkosmos)),
+Milan Curcic ([@awvwgk](https://github.com/milancurcic))
+
+## Optimizers in a deep learning framework
+
+[neural-fortran](https://github.com/modern-fortran/neural-fortran) is a parallel Fortran framework for deep learning.
+Currently, neural-fortran is capable of training and inference of dense (fully connected)
+and convolutional neural networks using stochastic and mini-batch gradient descent optimizers.
+However, more versatile training and learning from a broader range of problems and datasets
+require other optimization algorithms such as RMSprop, Adam, and similar
+(e.g. see [Keras optimizers](https://github.com/modern-fortran/neural-fortran)).
+In this project, the contributor would implement, document, and test several most commonly
+used optimizers.
+The outcome of this project would be much broader applicability of neural-fortran.
+
+__Expected outcomes:__ Design and implement several popular optimizers in neural-fortran
+
+__Skills preferred:__ Fortran, linear algebra
+
+__Difficulty:__ intermediate, 175 hours
+
+__Mentors:__
+Milan Curcic ([@awvwgk](https://github.com/milancurcic))
+Jeremie Vandenplas ([@jvdp1](https://github.com/jvdp1))
