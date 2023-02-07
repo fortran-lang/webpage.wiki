@@ -407,5 +407,5 @@ __Skills preferred:__ Fortran, linear algebra
 __Difficulty:__ intermediate, 175 hours
 
 __Mentors:__
-Milan Curcic ([@awvwgk](https://github.com/milancurcic))
+Milan Curcic ([@milancurcic](https://github.com/milancurcic)),
 Jeremie Vandenplas ([@jvdp1](https://github.com/jvdp1))
