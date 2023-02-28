@@ -409,3 +409,18 @@ __Difficulty:__ intermediate, 175 hours
 __Mentors:__
 Milan Curcic ([@milancurcic](https://github.com/milancurcic)),
 Jeremie Vandenplas ([@jvdp1](https://github.com/jvdp1))
+
+## Fortran Graphics Library 
+
+Fortran does not have native graphics handling capabilities. While several bindings interfacing Fortran to graphics and plotting libraries are available (e.g., [f03gl](https://www-stone.ch.cam.ac.uk/pub/f03gl/index.xhtml), [sdl](https://github.com/interkosmos/fortran-sdl2), [pyplot](https://github.com/jacobwilliams/pyplot-fortran), [dislin](https://www.dislin.de/exa_f90.html#section_12d), [plplot](https://plplot.sourceforge.net) ), no up-to-date open-source graphics package with a pure, modern Fortran API is available. 
+
+The aim of this project is to lay out the basics of an object-oriented "canvas" representation in object-oriented Fortran. The contributor would implement, document, and test basic graphics classes (2d points, lines, brushes, etc.), an abstract graphics canvas API with backends to both file and graphics devices (i.e., bitmap, PNG, OpenGL, SVG, etc.) The outcome of this project would be a contribution to the development of a platform-agnostic graphics library for Fortran.  
+
+__Expected outcomes:__ Design and implement classes for 2d graphics primitives, a unified graphics canvas API, and several backend implementations.
+
+__Skills preferred:__ Fortran, C, 2D graphics basics 
+
+__Difficulty:__ intermediate, 350 hours
+
+__Mentors:__
+Federico Perini ([@perazz](https://github.com/perazz))
