@@ -45,7 +45,7 @@ __Difficulty:__ intermediate, 350 hours
 
 __Mentors:__
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
-Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
+Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)), Umashankar Sivakumar ([@usivakum](https://github.com/usivakum))
 
 ## Local Package Repository (fpm)
 
