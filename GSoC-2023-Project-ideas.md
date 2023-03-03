@@ -173,7 +173,7 @@ __Difficulty:__ easy, 175 hours
 
 __Mentors:__
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
-Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/))
+Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/)), Umashankar Sivakumar ([@usivakum](https://github.com/usivakum))
 
 ## Parallel builds (fpm)
 
