@@ -14,3 +14,4 @@
 * Gagandeep Singh ([GitLab](https://gitlab.com/czgdp18071))
 * Jeremie Vandenplas ([GitHub](https://github.com/jvdp1))([Email](mailto:jeremie.vandenplas@gmail.com))
 * Minh Dao ([GitHub](https://github.com/minhqdao))([Email](mailto:hello@minhdao.de))
+* Arteev Raina ([Github](https://github.com/arteevraina))([Email](mailto:arteevraina@gmail.com))
