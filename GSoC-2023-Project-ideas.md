@@ -412,6 +412,23 @@ __Mentors:__
 Milan Curcic ([@milancurcic](https://github.com/milancurcic)),
 Jeremie Vandenplas ([@jvdp1](https://github.com/jvdp1))
 
+## Parallelization of fastGPT
+
+The [fastGPT](https://github.com/certik/fastGPT) project is a fast GPT-2 Fortran implementation, comparable to PyTorch in speed.
+Currently it runs in serial. The goal of this project would be to parallelize it using MPI and/or coarrays. The core of fastGPT is less than 300 lines of straightforward array computation, so it is an ideal codebase for parallelization. We will help the student with understanding the code and estimating the theoretical performance peak and then try to achieve it, both in serial and then in parallel. Part of this project can also be to use reduced precision model (using 16bit or even 8bit floats instead of the default 32bit). We can also investigate how to run it efficiently on a GPU.
+
+The outcome of this project would be to create the fastest GPT-2 inference implementation.
+
+__Expected outcomes:__ Design and implement parallelization for fastGPT
+
+__Skills preferred:__ Fortran, linear algebra
+
+__Difficulty:__ intermediate, 175 hours
+
+__Mentors:__
+Ondřej Čertík ([@certik](https://github.com/certik)),
+Milan Curcic ([@milancurcic](https://github.com/milancurcic))
+
 ## Fortran Graphics Library 
 
 Fortran does not have native graphics handling capabilities. While several bindings interfacing Fortran to graphics and plotting libraries are available (e.g., [f03gl](https://www-stone.ch.cam.ac.uk/pub/f03gl/index.xhtml), [sdl](https://github.com/interkosmos/fortran-sdl2), [pyplot](https://github.com/jacobwilliams/pyplot-fortran), [dislin](https://www.dislin.de/exa_f90.html#section_12d), [plplot](https://plplot.sourceforge.net) ), no up-to-date open-source graphics package with a pure, modern Fortran API is available. 
