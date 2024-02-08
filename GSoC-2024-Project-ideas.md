@@ -47,6 +47,42 @@ __Mentors:__
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)), Umashankar Sivakumar ([@usivakum](https://github.com/usivakum))
 
+
+## Build Process Enhancements (fpm)
+
+Fortran Package Manager (fpm) is pivotal for long-term Fortran success. This GSoC project aims to improve fpm’s build process by improving dependency detection, optimizing linking, implementing shared libraries, ensuring safe concurrent builds, and introducing external Makefile generation.
+
+The project will address the following tasks:
+1. **Dependency Detection**:
+     - Enhance fpm’s dependency detection to minimize rebuilds by parsing or hashing module/submodule files or parsing procedure interfaces in module files. fpm should not rebuild dependencies to a module whose public interface has not changed.
+2. **Linking Optimization:**
+     - Replace one-liner linking with static libraries to prevent line buffer overflow in Windows builds.
+3. **Shared Library Implementation:**
+     - Introduce support for shared library targets for project flexibility.
+4. **Safe Concurrent Builds:**
+     - Implement file locking for safe concurrent invocations, especially during OpenMP builds, to prevent data corruption.
+5. **External Makefile Generation:**
+     - Enable generation of external Makefiles akin to `cmake -G` for advanced project configuration.
+
+__Expected Outcomes__:
+* Enhanced dependency tracking and reduced rebuild times.
+* Improved reliability in linking, particularly in Windows.
+* Increased project versatility with shared library support.
+* Safer concurrent builds through file locking.
+* Greater project configuration flexibility with external Makefile generation.
+
+**Difficulty:** Intermediate, 175 hours.
+
+**Mentors:**
+Federico Perini ([@perazz](https://github.com/perazz)), Jose Alvez ([@jalvesz](https://github.com/jalvesz))
+
+**Project Repository:** https://github.com/fortran-lang/fpm
+
+**Prerequisites for Applicants:**
+* Proficiency in Fortran.
+* Understanding of package management and build systems.
+* Strong software development skills.
+
 ## Local Package Repository (fpm)
 
 Fpm currently supports decentralized package dependencies whereby dependencies are specified without a central registry.
