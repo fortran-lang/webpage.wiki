@@ -143,30 +143,6 @@ __Mentors:__
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
 
-## Source Code Distribution with Foreign Build Systems (fpm)
-
-The aim of this project is to enable fpm to create source code distributions of itself that can be bootstrapped without fpm.
-Desired features include:
-
-- Allow fpm to generate source code distributions with non-fpm build systems.
-- Generated source code distribution should allow to build fpm project without fpm, git or internet access.
-- Potential third-party build systems are CMake and Meson.
-- Allow easier distribution and packaging of fpm via various packaging ecosystems.
-
-__Related issues:__
-- [fpm#69](https://github.com/fortran-lang/fpm/issues/69): Have CMake and Make backends
-- [fpm#70](https://github.com/fortran-lang/fpm/issues/70): Have a Conda backend
-
-__Expected outcomes:__ fpm can generate source code distributions of packages that can be build using CMake and/or Meson.
-
-__Skills preferred:__ Fortran programming, experience using one or more build systems
-
-__Difficulty:__ intermediate, 175 hours
-
-__Mentors:__ 
-Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
-Laurence Kedward ([@lkedward](https://github.com/lkedward))
-
 ## Standard Conformance Suite
 
 Fortran compilers' support for ISO Fortran standards generally lag the publication of the standard by
@@ -195,37 +171,6 @@ __Mentors:__
 Damian Rouson ([@rouson](https://github.com/rouson)),
 Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
 Ondřej Čertík ([@certik](https://github.com/certik))
-
-## Support for C++ (fpm)
-
-Enabling fpm to compile C++ projects would make a whole number of projects available in the Fortran ecosystems, most importantly the LFortran compiler and its AST parser.
-This requires fpm to handle C++ headers and modules (source scanner) and being able to link Fortran and C++ correctly into executables.
-
-__Expected outcomes:__ fpm integrates with a C++ compiler and successfully builds a C++ package.
-
-__Skills preferred:__ Fortran and C++ programming
-
-__Difficulty:__ easy, 175 hours
-
-__Mentors:__
-Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
-Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/)), Umashankar Sivakumar ([@usivakum](https://github.com/usivakum))
-
-## Parallel builds (fpm)
-
-Currently, `fpm` builds Fortran packages serially: one file at a time.
-Because `fpm` is written in Fortran, however, independent branches of the file dependency tree could be built parallel using Fortran's native parallel programming features, which are usually referred to as [Coarray Fortran](https://www.youtube.com/watch?v=01-ez4v4YPc).
-The International Fortran Conference 2021 keynote address presented a [mock demonstration](https://www.youtube.com/watch?v=ZTidOSH3Ank&t=1460s) how the use of the Framework for Extensible Asynchronous Task Scheduling ([FEATS](https://github.com/sourceryinstitute/feats)) could be applied to parallelize the `fpm` build process based on traversing a dependency tree encapsulated in a Directed Acyclic Graph ([DAG](https://github.com/sourceryinstitute/dag)) bobject.
-
-__Expected outcomes:__ `fpm` successfully executes package-building processes in parallel
-
-__Skills preferred:__ Fortran programming and parallel programming
-
-__Difficulty:__ advanced, 350 hours
-
-__Mentors:__
-Damian Rouson [@rouson](https://github.com/rouson)
-Brad Richardson [@everythingfunctional](https://github.com/everythingfunctional)
 
 ## File system library (stdlib)
 
