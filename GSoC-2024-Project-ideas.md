@@ -230,31 +230,35 @@ Ondřej Čertík ([@certik](https://github.com/certik)),
 Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/)),
 Jeremie Vandenplas ([@jvdp1](https://github.com/jvdp1))
 
-## Faster string to number conversion (stdlib)
+## String to number conversion (stdlib)
 
-This project would implement a library or a module for stdlib for fast number parsing in Fortran.
-It could involve:
+This project will enhance stdlib's string handling capabilities for fast number parsing in Fortran.
 
-* Extend the methods for different number types
-* Enable defining by the user whether to use ‘.’ or ‘,’ as the decimal place marker. ‘e’/‘E’ or ‘d’/‘D’ for the exponent in case of floats.
-* Explore ways to improve robustness and efficiency, e.g. error handling.
-* Testing and benchmarking across compiler vendors, operating systems, and CPU architectures.
+Recently, a new module was added to stdlib called [`stdlib_str2num`](https://github.com/fortran-lang/stdlib/blob/master/src/stdlib_str2num.fypp) which implements fast routines for converting strings to numerical types. The participant would get familiar with these implementations and subsequently:
+
+- Create a full benchmark suite for the string to number conversion, across compiler vendors, operating systems, and CPU architectures.
+
+- Explore ways to improve robustness and efficiency, e.g. error handling.
+
+- Propose a shallow interface for the [string_type](https://github.com/fortran-lang/stdlib/blob/master/src/stdlib_string_type.fypp) facility in stdlib.
+
+- Propose an enhancement to the [loadtxt](https://github.com/fortran-lang/stdlib/blob/master/src/stdlib_io.fypp) facility function to speed-up file reading.
+
+- Depending on the advancement, the participant is also encouraged to include a roadmap for inclusion of the inverse conversion by following the initiative in this thread [ryu-based to_string function](https://github.com/fortran-lang/stdlib/issues/627)
 
 __Relevant thread on Fortran Discrouse__: [Faster string to double](https://fortran-lang.discourse.group/t/faster-string-to-double/2208)
 
-__WIP implementation:__ [Fortran-String-to-Num](https://github.com/jalvesz/Fortran-String-to-Num)
-
-__Expected outcomes:__ Implement a standalone library or a stdlib module for fast string to real conversion
+__Expected outcomes:__ Enhancement of stdlib fast string to number conversion
 
 __Skills preferred:__ Fortran and C programming, understanding of floating-point arithmetic
 
-__Difficulty:__ advanced, 350 hours
+__Difficulty:__ intermediate, 175 hours
 
 __Mentors:__
-Jose Alves ([@jalvesz](https://github.com/jalvesz))),
+José Alves ([@hkvzjal](https://github.com/jalvesz))
 Carl Burkert ([@carltoffel](https://github.com/carltoffel))
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
-Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/))
+Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/)),
 
 ## Compile stdlib, fpm, and other Fortran-lang projects (LFortran)
 
