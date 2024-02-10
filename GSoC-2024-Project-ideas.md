@@ -74,7 +74,7 @@ __Expected Outcomes__:
 **Difficulty:** Intermediate, 175 hours.
 
 **Mentors:**
-Federico Perini ([@perazz](https://github.com/perazz)), Jose Alvez ([@jalvesz](https://github.com/jalvesz))
+Federico Perini ([@perazz](https://github.com/perazz)), José Alves ([@jalvesz](https://github.com/jalvesz)), Henil Panchal ([@henilp105](https://github.com/henilp105))
 
 **Project Repository:** https://github.com/fortran-lang/fpm
 
