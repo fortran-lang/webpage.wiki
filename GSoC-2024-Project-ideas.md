@@ -83,37 +83,6 @@ Federico Perini ([@perazz](https://github.com/perazz)), José Alves ([@jalvesz](
 * Understanding of package management and build systems.
 * Strong software development skills.
 
-## Local Package Repository (fpm)
-
-Fpm currently supports decentralized package dependencies whereby dependencies are specified without a central registry.
-A long-term goal for Fortran-Lang is to host a community-supported registry of fpm packages and for fpm to support interfacing with this and other registries to simplify dependency management.
-
-This project idea aims to accomplish a major step towards a central package registry by implementing support in fpm for a locally hosted package registry.
-In particular, this project will entail:
-
-- Defining the manifest syntax to use dependencies from a registry
-- Implementing support for looking up and loading a (local) registry
-- Allowing fpm to manage a local registry by fetching it from a remote registry
-
-__Related issues:__
-- [fpm#321](https://github.com/fortran-lang/fpm/issues/321): Implement support for a local registry
-- [fpm#35](https://github.com/fortran-lang/fpm/issues/35): Full package registry
-
-__See also:__
-- [fpm-registry](https://github.com/fortran-lang/fpm-registry): Prototype central registry
-- [fpm-search](https://github.com/urbanjost/fpm-search): fpm app for searching the registry for fpm packages
-
-__Expected outcomes:__ Implemented a repository of fpm packages as a service 
-
-__Skills preferred:__ Fortran programming, experience using fpm and one or more package managers
-
-__Difficulty:__ intermediate, 350 hours
-
-__Mentors:__
-Laurence Kedward ([@lkedward](https://github.com/lkedward)),
-Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
-Milan Curcic ([@milancurcic](https://github.com/milancurcic))
-
 ## Extended Testing Support (fpm)
 
 The aim of this project is to create a manifest specification to provide defaults to executable targets in fpm projects.
