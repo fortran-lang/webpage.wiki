@@ -210,14 +210,16 @@ __Discourse thread:__
 
 __Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
-## Sparse matrices (stdlib)
+## Linear algebra and sparse matrices (stdlib)
 
-Implementing a standardized API for procedures to handle (COO and CSR) sparse matrices.
-Both non-OO low-level API and OO API should be implemented.
+Implementing a standardized API for procedures to handle sparse matrices and linear algebra operations. The API should contain the well known formats COO, CSR and optionally include also CSC, ELLPACK and DIA.
+A hierarchical architecture shall be chosen such that non-OO low-level API and high level OO API can can be easily implemented, tested and extended.
 
-__Related issue__: [#38](https://github.com/fortran-lang/stdlib/issues/38)
+The API development should closely follow the developements on dense [linear algebra](https://fortran-lang.discourse.group/t/linear-algebra-support-in-stdlib/6917) in order to keep a coherent interface for sparse and dense matrices.
 
-__WIP implementation__: [#189](https://github.com/fortran-lang/stdlib/pull/189)
+__Related issue__: [#38](https://github.com/fortran-lang/stdlib/issues/38) [749](https://github.com/fortran-lang/stdlib/issues/749)
+
+__WIP implementations__: [#189](https://github.com/fortran-lang/stdlib/pull/189) [#760](https://github.com/fortran-lang/stdlib/pull/760) [FSPARSE](https://github.com/jalvesz/FSPARSE)
 
 __Expected outcomes:__ Implemented sparse matrix functionality in the `stdlib_linalg` module
 
@@ -228,7 +230,9 @@ __Difficulty:__ advanced, 350 hours
 __Mentors:__
 Ondřej Čertík ([@certik](https://github.com/certik)),
 Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/)),
-Jeremie Vandenplas ([@jvdp1](https://github.com/jvdp1))
+Jeremie Vandenplas ([@jvdp1](https://github.com/jvdp1)),
+Jose Alves ([@jalvesz](https://github.com/jalvesz)),
+Federico Perini ([@perazz](https://github.com/perazz))
 
 ## String to number conversion (stdlib)
 
@@ -236,15 +240,11 @@ This project will enhance stdlib's string handling capabilities for fast number 
 
 Recently, a new module was added to stdlib called [`stdlib_str2num`](https://github.com/fortran-lang/stdlib/blob/master/src/stdlib_str2num.fypp) which implements fast routines for converting strings to numerical types. The participant would get familiar with these implementations and subsequently:
 
-- Create a full benchmark suite for the string to number conversion, across compiler vendors, operating systems, and CPU architectures.
-
-- Explore ways to improve robustness and efficiency, e.g. error handling.
-
-- Propose a shallow interface for the [string_type](https://github.com/fortran-lang/stdlib/blob/master/src/stdlib_string_type.fypp) facility in stdlib.
-
-- Propose an enhancement to the [loadtxt](https://github.com/fortran-lang/stdlib/blob/master/src/stdlib_io.fypp) facility function to speed-up file reading.
-
-- Depending on the advancement, the participant is also encouraged to include a roadmap for inclusion of the inverse conversion by following the initiative in this thread [ryu-based to_string function](https://github.com/fortran-lang/stdlib/issues/627)
+* Create a full benchmark suite for the string to number conversion, across compiler vendors, operating systems, and CPU architectures.
+* Explore ways to improve robustness and efficiency, e.g. error handling.
+* Propose a shallow interface for the [string_type](https://github.com/fortran-lang/stdlib/blob/master/src/stdlib_string_type.fypp) facility in stdlib.
+* Propose an enhancement to the [loadtxt](https://github.com/fortran-lang/stdlib/blob/master/src/stdlib_io.fypp) facility function to speed-up file reading.
+* Depending on the advancement, the participant is also encouraged to include a roadmap for inclusion of the inverse conversion by following the intitiative in this thread [ryu-based to_string function](https://github.com/fortran-lang/stdlib/issues/627)
 
 __Relevant thread on Fortran Discrouse__: [Faster string to double](https://fortran-lang.discourse.group/t/faster-string-to-double/2208)
 
@@ -252,13 +252,13 @@ __Expected outcomes:__ Enhancement of stdlib fast string to number conversion
 
 __Skills preferred:__ Fortran and C programming, understanding of floating-point arithmetic
 
-__Difficulty:__ intermediate, 175 hours
+__Difficulty:__ advanced, 350 hours
 
 __Mentors:__
-José Alves ([@hkvzjal](https://github.com/jalvesz))
+Jose Alves ([@jalvesz](https://github.com/jalvesz)),
 Carl Burkert ([@carltoffel](https://github.com/carltoffel))
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
-Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/)),
+Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/))
 
 ## Compile stdlib, fpm, and other Fortran-lang projects (LFortran)
 
