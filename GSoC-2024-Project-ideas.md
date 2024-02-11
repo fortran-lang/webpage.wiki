@@ -248,7 +248,7 @@ __Difficulty:__ intermediate, 350 hours
 
 **Mentors** - Gagandeep Singh (Gitlab - [@czgdp18071](https://gitlab.com/czgdp18071))
 
-## Compiling SciPy with LFortran
+## Compiling SciPy with LFortran (LFortran)
 
 Compile all Fortran files in SciPy with LFortran. This project involves making improvements to the fixed form parser in LFortran if needed and then mainly implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
 
@@ -262,7 +262,7 @@ __Difficulty:__ intermediate, 350 hours
 
 **Mentors** - Ondřej Čertík
 
-## Parser + ASR (for F2PY)
+## Parser + ASR (for F2PY) (LFortran)
 Enhance the frontend parser to allow for more generic extensions and keywords. In particular, parsing the `pyf` or signature file format consumed by F2PY. This would mean that SciPy can be directly transformed to the ASR representation without a fixed form parser. 
 
 This also involves adding nodes to the ASR itself.
@@ -275,7 +275,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Mentors:__ Rohit Goswami ([@HaoZeke](https://github.com/HaoZeke))
 
-## Other LFortran ideas
+## Other LFortran ideas (LFortran)
 
 See LFortran's ideas list for more ideas for GSoC projects: https://github.com/lfortran/lfortran/wiki/GSoC-2023-Ideas
 
