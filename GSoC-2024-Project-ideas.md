@@ -275,20 +275,6 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Mentors:__ Rohit Goswami ([@HaoZeke](https://github.com/HaoZeke))
 
-## Language Server (LFortran + fortls)
-
-This project would be used to first serialize the ASR and then use it within a language server.
-
-__Expected outcomes:__ LFortran can be used as a Fortran language server that can be used in other software such as source code editors and IDEs.
-
-__Skills preferred:__ Fortran and C++ programming
-
-__Difficulty:__ intermediate, 350 hours
-
-__Mentors:__
-Ondřej Čertík ([@certik](https://github.com/certik)), 
-Giannis Nikiteas ([@gnikit](https://github.com/gnikit))
-
 ## Other LFortran ideas
 
 See LFortran's ideas list for more ideas for GSoC projects: https://github.com/lfortran/lfortran/wiki/GSoC-2023-Ideas
