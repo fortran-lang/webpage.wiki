@@ -112,34 +112,25 @@ __Mentors:__
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional))
 
-## Standard Conformance Suite
+## Export build order and `compile_commands.json` (fpm)
 
-Fortran compilers' support for ISO Fortran standards generally lag the publication of the standard by
-several years or longer.  Fortran consultants Ian Chivers and Jane Sleightholme periodically publish
-a [paper](https://dl.acm.org/doi/10.1145/3432987.3432991) containing a table detailing the standard
-features supported by 10 compilers.  Gathering the tabulated data requires a considerable amount of
-effort on the part of the authors and the compiler developers.  The chosen venue for publishing the 
-table also puts it behind a paywall: access requires a subscription to ACM SIGPLAN Fortran Forum.
-The project will automate the generation of the table, make it more detailed and empower the community to contribute to
-by submitting small tests to an open-source conformance test suite.
+`fpm` has the ability to automatically determine the build order of a project's
+source files. This information is valuable to third party tools such as
+language servers and code analysis tools. The goal of this project is to
+export the build order of a project's source files in the `compile_commands.json`.
 
-__Prior work:__
-- [fortran-compiler-tests](https://github.com/nncarlson/fortran-compiler-tests)
-- [flibs chkfeatures](https://sourceforge.net/p/flibs/svncode/HEAD/tree/trunk/chkfeatures/)
-- [Defunct](https://github.com/sourceryinstitute/Defunct)
-- [Fortran Testsuite Proposal](https://github.com/j3-fortran/fortran_proposals/issues/57)
+An extension of this project is to implement the full syntax of
+`compile_commands.json` as described in the [Clang documentation](https://clang.llvm.org/docs/JSONCompilationDatabase.html). This would bring `fpm` a step closer
+to being compatible with other build tools.
 
-__Expected outcomes:__ A comprehensive test suite that generates a report of standard conformance for any Fortran compiler.
-The suite is not expected to be 100% complete by the end of the project, but should be significant in terms of standard coverage.
+**Expected outcomes:** `fpm` will export a `compile_commands.json` file.
 
-__Skills preferred:__ Fortran programming, experience reading and interpreting the Fortran Standard, and writing tests
+**Skills preferred:** Fortran
 
-__Difficulty:__ advanced, 350 hours
+**Difficulty:** advanced, 175-350 hours
 
-__Mentors:__
-Damian Rouson ([@rouson](https://github.com/rouson)),
-Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
-Ondřej Čertík ([@certik](https://github.com/certik))
+**Mentors**:
+Giannis Nikiteas ([@gnikit](https://github.com/gnikit))
 
 ## File system library (stdlib)
 
