@@ -378,6 +378,35 @@ with `fpm` to build and run projects, tests and examples.
 **Mentors**:
 Giannis Nikiteas ([@gnikit](https://github.com/gnikit))
 
+## Standard Conformance Suite
+
+Fortran compilers' support for ISO Fortran standards generally lag the publication of the standard by
+several years or longer.  Fortran consultants Ian Chivers and Jane Sleightholme periodically publish
+a [paper](https://dl.acm.org/doi/10.1145/3432987.3432991) containing a table detailing the standard
+features supported by 10 compilers.  Gathering the tabulated data requires a considerable amount of
+effort on the part of the authors and the compiler developers.  The chosen venue for publishing the 
+table also puts it behind a paywall: access requires a subscription to ACM SIGPLAN Fortran Forum.
+The project will automate the generation of the table, make it more detailed and empower the community to contribute to
+by submitting small tests to an open-source conformance test suite.
+
+__Prior work:__
+- [fortran-compiler-tests](https://github.com/nncarlson/fortran-compiler-tests)
+- [flibs chkfeatures](https://sourceforge.net/p/flibs/svncode/HEAD/tree/trunk/chkfeatures/)
+- [Defunct](https://github.com/sourceryinstitute/Defunct)
+- [Fortran Testsuite Proposal](https://github.com/j3-fortran/fortran_proposals/issues/57)
+
+__Expected outcomes:__ A comprehensive test suite that generates a report of standard conformance for any Fortran compiler.
+The suite is not expected to be 100% complete by the end of the project, but should be significant in terms of standard coverage.
+
+__Skills preferred:__ Fortran programming, experience reading and interpreting the Fortran Standard, and writing tests
+
+__Difficulty:__ advanced, 350 hours
+
+__Mentors:__
+Damian Rouson ([@rouson](https://github.com/rouson)),
+Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
+Ondřej Čertík ([@certik](https://github.com/certik))
+
 ## Coarray Fortran Framework of Efficient Interfaces to Network Environments ([Caffeine](https://github.com/berkeleylab/caffeine))
 
 This project would add support for grouping images (parallel processes) into teams that allow submodes to execute independently.
