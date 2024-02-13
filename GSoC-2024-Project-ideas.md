@@ -41,6 +41,7 @@ Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang
   - [Allow running Fortran in the browser](#allow-running-fortran-in-the-browser)
   - [Language Server](#language-server-lfortran)
   - [Parser + ASR (for F2PY)](#parser--asr-for-f2py-lfortran)
+  - [Other LFortran ideas](#other-lfortran-ideas-lfortran)
 - fortls - Fortran Language Server
   - [MPI support](#mpi-support-fortls)
   - [Semantic highlighting and collapsable scopes](#semantic-highlighting-and-collapsable-scopes-fortls)
@@ -323,6 +324,10 @@ __Expected outcomes:__ LFortran's ASR is improved such that it can parse the `py
 __Skills preferred:__ Fortran and C++ programming
 
 __Mentors:__ Rohit Goswami ([@HaoZeke](https://github.com/HaoZeke))
+
+## Other LFortran ideas (LFortran)
+
+More LFortran project ideas for GSoC can be found at: <https://github.com/lfortran/lfortran/wiki/GSoC-2024-Ideas>
 
 ## MPI support (fortls)
 
