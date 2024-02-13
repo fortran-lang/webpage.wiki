@@ -17,6 +17,38 @@ If you have your own project idea that is not listed here, let us know.
 
 Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang/webpage/wiki/GSoC-2023-Mentors)
 
+## Project Index
+
+- fpm - Fortran Package Manager
+  - [Version Constraint Resolution](#version-constraint-resolution-fpm)
+  - [Build Process Enhancements](#build-process-enhancements-fpm)
+  - [Extended Testing Support](#extended-testing-support-fpm)
+  - [Export build order and `compile_commands.json`](#export-build-order-and-compile_commandsjson-fpm)
+- stdlib - Fortran Standard Library
+  - [File system library](#file-system-library-stdlib)
+  - [Library to work with OS processes](#library-to-work-with-os-processes-stdlib)
+  - [Linear algebra and sparse matrices](#linear-algebra-and-sparse-matrices-stdlib)
+  - [String to number conversion](#string-to-number-conversion-stdlib)
+- LFortran
+  - [Compile stdlib, fpm, and other Fortran-lang projects](#compile-stdlib-fpm-and-other-fortran-lang-projects-lfortran)
+  - [Compiling SciPy with LFortran](#compiling-scipy-with-lfortran-lfortran)
+  - [Parser + ASR (for F2PY)](#parser--asr-for-f2py-lfortran)
+  - [Other LFortran ideas](#other-lfortran-ideas-lfortran)
+- fortls - Fortran Language Server
+  - [MPI support](#mpi-support-fortls)
+  - [Semantic highlighting and collapsable scopes](#semantic-highlighting-and-collapsable-scopes-fortls)
+  - [Replace explicit LSP interface with pygls](#replace-explicit-lsp-interface-with-pygls-fortls)
+- vscode-fortran-support - Modern Fortran for VS Code
+  - [Python environment manager](#python-environment-manager-vscode-fortran-support)
+  - [vscode integration with fpm](#vscode-integration-with-fpm-vscode-fortran-support)
+- Other
+  - [Standard Conformance Suite](#standard-conformance-suite)
+  - [Coarray Fortran Framework of Efficient Interfaces to Network Environments (Caffeine)](#coarray-fortran-framework-of-efficient-interfaces-to-network-environments-caffeine)
+  - [Get fortran-lang/minpack to be used in SciPy](#get-fortran-langminpack-to-be-used-in-scipy)
+  - [Improving fastGPT: Making it Faster, Easier to Use, and More General](#improving-fastgpt-making-it-faster-easier-to-use-and-more-general)
+  - [Fortran Graphics Library](#fortran-graphics-library)
+
+-----
 ## Version Constraint Resolution (fpm)
 
 The current decentralized package system in fpm allows dependencies to be fetched via a git repository URL. As part of this, a git tag or commit can be given to require a specific version of a dependency. There is however no way of specifying version compatibility requirements (_e.g._ `>= 1.0.0, <2.0.0`) and no way to resolve such requirements across a dependency tree.
