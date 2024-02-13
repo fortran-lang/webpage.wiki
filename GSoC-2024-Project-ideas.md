@@ -36,10 +36,11 @@ Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang
   - [Linear algebra and sparse matrices](#linear-algebra-and-sparse-matrices-stdlib)
   - [String to number conversion](#string-to-number-conversion-stdlib)
 - LFortran
-  - [Compile stdlib, fpm, and other Fortran-lang projects](#compile-stdlib-fpm-and-other-fortran-lang-projects-lfortran)
   - [Compiling SciPy with LFortran](#compiling-scipy-with-lfortran-lfortran)
+  - [Compile benchmarking code written in Fortran with LFortran and improving LFortran's performance on these benchmarks](#compile-benchmarking-code-written-in-fortran-with-lfortran-and-improving-lfortrans-performance-on-these-benchmarks-lfortran)
+  - [Allow running Fortran in the browser](#allow-running-fortran-in-the-browser)
+  - [Language Server](#language-server-lfortran)
   - [Parser + ASR (for F2PY)](#parser--asr-for-f2py-lfortran)
-  - [Other LFortran ideas](#other-lfortran-ideas-lfortran)
 - fortls - Fortran Language Server
   - [MPI support](#mpi-support-fortls)
   - [Semantic highlighting and collapsable scopes](#semantic-highlighting-and-collapsable-scopes-fortls)
@@ -256,28 +257,24 @@ Carl Burkert ([@carltoffel](https://github.com/carltoffel))
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
 Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi/))
 
-## Compile stdlib, fpm, and other Fortran-lang projects (LFortran)
+## Compile benchmarking code written in Fortran with LFortran and improving LFortran's performance on these benchmarks (LFortran)
 
-In this project, the student would work on implementing LFortran features
-toward successfully compiling stdlib, fpm, and other Fortran-lang projects.
+https://benchmarksgame-team.pages.debian.net/benchmarksgame/fastest/fortran.html contains all the benchmark codes written for various problems such as `n-body`, `sepctral norm`, `mandelbrot`. The workflow would involve first doing bug fixes to compile the code (modifying the input code would be okay) with LFortran and producing correct outputs. Then, improving LFortran to perform better or equivalent to other Fortran compilers such as GFortran.
 
-The project can be any one of the following,
+`n-body` already compiles with workarounds with LFortran main. See, https://github.com/lfortran/lfortran/pull/1213. More work needs to be done for other benchmark codes. 
 
-1. Compile with `--symtab-only` mode (Recommended for 18 hours/week sized projects)
-2. Compile with normal `lfortran` i.e., without using any extra flags - `stdlib` already compiles with `--symtab-only` mode (though `stdlib/tests` don't work as of now but other than that everything works). For compiling without any flags, the work is in progress. [This gist](https://gist.github.com/czgdp1807/a4ad276fdb42f6ebb043389427fba635) contains instructions to find out the current state. You can do something similar for `fpm` and other Fortran-lang projects. Note that, it would be good to use a specific commit of `stdlib`, `fpm` through out the project, instead of always using the `master`/`main` branches. (Recommended for 36 hours/week sized projects. For `stdlib` we will consider 18 hours/week sized projects because, `--symtab-only` mode is already working to a great extent).
-3. Adding support to LLVM backend for `stdlib` - This cannot be done without significantly making progress on second idea (i.e., the above point). So, it is recommended for 36 hours/week sized projects.
 
-__Expected outcomes:__ LFortran can build stdlib and fpm.
+__Expected outcomes:__ LFortran can compile as many benchmark codes as possible. Performing better than other compilers would be an additional plus.
 
 __Skills preferred:__ Fortran and C++ programming
 
-__Difficulty:__ Intermediate, 350 hours
+__Difficulty:__ intermediate/hard, 350 hours
 
-**Mentors** - Gagandeep Singh (Gitlab - [@czgdp18071](https://gitlab.com/czgdp18071))
+**Mentors** - Gagandeep Singh (Github - [@czgdp1807](https://github.com/czgdp1807))
 
 ## Compiling SciPy with LFortran (LFortran)
 
-Compile all Fortran files in SciPy with LFortran. This project involves making improvements to the fixed form parser in LFortran if needed and then mainly implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
+Currently LFortran compiles about 60% of all SciPy Fortran packages and can parse all the Fortran source code in SciPy. The goal of this project is to compile the rest of them. This project involves implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
 
 Being able to compile SciPy with LFortran would make a huge impact on both LFortran and SciPy.
 
@@ -289,22 +286,43 @@ __Difficulty:__ intermediate, 350 hours
 
 **Mentors** - Ondřej Čertík ([@certik](https://github.com/certik))
 
+## Allow running Fortran in the browser (LFortran)
+
+We have LFortran running in the browser using WASM here: https://dev.lfortran.org/, the goal of this project would be to improve the user interface. Here is a list of issues that the project can work on fixing: https://github.com/lfortran/lcompilers_frontend/issues
+
+This project would entail working with LFortran, LLVM, Emscripten,
+and Webassembly to allow running Fortran in the browser.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate, 350 hours
+
+**Mentors** - Ondřej Čertík
+
+## Language Server (LFortran)
+
+This project would be used to first serialize the ASR and then use it within a language server.
+
+__Expected outcomes:__ LFortran can be used as a Fortran language server that can be used in other software such as source code editors and IDEs.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate, 350 hours
+
+__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
+
 ## Parser + ASR (for F2PY) (LFortran)
 Enhance the frontend parser to allow for more generic extensions and keywords. In particular, parsing the `pyf` or signature file format consumed by F2PY. This would mean that SciPy can be directly transformed to the ASR representation without a fixed form parser. 
 
 This also involves adding nodes to the ASR itself.
 
+__Difficulty:__ intermediate, 350 hours
+
 __Expected outcomes:__ LFortran's ASR is improved such that it can parse the `pyf` format consumed by F2PY.
 
 __Skills preferred:__ Fortran and C++ programming
 
-__Difficulty:__ Intermediate, 350 hours
-
 __Mentors:__ Rohit Goswami ([@HaoZeke](https://github.com/HaoZeke))
-
-## Other LFortran ideas (LFortran)
-
-See LFortran's ideas list for more ideas for GSoC projects: https://github.com/lfortran/lfortran/wiki/GSoC-2023-Ideas
 
 ## MPI support (fortls)
 
