@@ -41,7 +41,7 @@ __Expected outcomes:__ Implemented a working version constraint mechanism in fpm
 
 __Skills preferred:__ Fortran programming, experience with one or more build systems
 
-__Difficulty:__ intermediate, 350 hours
+__Difficulty:__ Intermediate, 350 hours
 
 __Mentors:__
 Brad Richardson ([@everythingfunctional](https://github.com/everythingfunctional)),
@@ -73,15 +73,10 @@ __Expected Outcomes__:
 
 **Difficulty:** Intermediate, 175 hours.
 
+**Skills preferred:** Fortran programming, experience with one or more build systems
+
 **Mentors:**
 Federico Perini ([@perazz](https://github.com/perazz)), José Alves ([@jalvesz](https://github.com/jalvesz)), Henil Panchal ([@henilp105](https://github.com/henilp105))
-
-**Project Repository:** https://github.com/fortran-lang/fpm
-
-**Prerequisites for Applicants:**
-* Proficiency in Fortran.
-* Understanding of package management and build systems.
-* Strong software development skills.
 
 ## Extended Testing Support (fpm)
 
@@ -106,7 +101,7 @@ __Expected outcomes:__ fpm has broader and deeper testing functionality
 
 __Skills preferred:__ Fortran programming and writing unit tests
 
-__Difficulty:__ easy, 175 hours
+__Difficulty:__ Easy, 175 hours
 
 __Mentors:__
 Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)),
@@ -119,15 +114,15 @@ source files. This information is valuable to third party tools such as
 language servers and code analysis tools. The goal of this project is to
 export the build order of a project's source files in the `compile_commands.json`.
 
-An extension of this project is to implement the full syntax of
+The second leg of this project is to implement the full syntax of
 `compile_commands.json` as described in the [Clang documentation](https://clang.llvm.org/docs/JSONCompilationDatabase.html). This would bring `fpm` a step closer
 to being compatible with other build tools.
 
-**Expected outcomes:** `fpm` will export a `compile_commands.json` file.
+**Expected outcomes:** `fpm` will export a complete `compile_commands.json` file.
 
-**Skills preferred:** Fortran
+**Skills preferred:** Fortran programming, experience with one or more build systems
 
-**Difficulty:** advanced, 175-350 hours
+**Difficulty:** Hard, 350 hours
 
 **Mentors**:
 Giannis Nikiteas ([@gnikit](https://github.com/gnikit))
@@ -149,7 +144,7 @@ __Expected outcomes:__ Implemented an stdlib module that provides cross-platform
 
 __Skills preferred:__ Fortran and C programming, experience using Linux, macOS, and Windows
 
-__Difficulty:__ intermediate, 350 hours
+__Difficulty:__ Intermediate, 350 hours
 
 __Mentors__:
 Arjen Markus ([@arjenmarkus](https://github.com/arjenmarkus)),
@@ -166,7 +161,9 @@ __Related issues:__
 __Discourse thread:__
 - [Ideas for command module](https://fortran-lang.discourse.group/t/ideas-for-command-module/439)
 
-*Difficulty*: intermediate, 350 hours
+__Skills preferred:__ Fortran and C programming, experience using Linux, macOS, and Windows
+
+__Difficulty:__ Intermediate, 350 hours
 
 __Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
@@ -185,7 +182,7 @@ __Expected outcomes:__ Implemented sparse matrix functionality in the `stdlib_li
 
 __Skills preferred:__ Fortran programming, understanding of linear algebra
 
-__Difficulty:__ advanced, 350 hours
+__Difficulty:__ Hard, 350 hours
 
 __Mentors:__
 Ondřej Čertík ([@certik](https://github.com/certik)),
@@ -212,7 +209,7 @@ __Expected outcomes:__ Enhancement of stdlib fast string to number conversion
 
 __Skills preferred:__ Fortran and C programming, understanding of floating-point arithmetic
 
-__Difficulty:__ advanced, 350 hours
+__Difficulty:__ Hard, 350 hours
 
 __Mentors:__
 Jose Alves ([@jalvesz](https://github.com/jalvesz)),
@@ -235,7 +232,7 @@ __Expected outcomes:__ LFortran can build stdlib and fpm.
 
 __Skills preferred:__ Fortran and C++ programming
 
-__Difficulty:__ intermediate, 350 hours
+__Difficulty:__ Intermediate, 350 hours
 
 **Mentors** - Gagandeep Singh (Gitlab - [@czgdp18071](https://gitlab.com/czgdp18071))
 
@@ -251,18 +248,18 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate, 350 hours
 
-**Mentors** - Ondřej Čertík
+**Mentors** - Ondřej Čertík ([@certik](https://github.com/certik))
 
 ## Parser + ASR (for F2PY) (LFortran)
 Enhance the frontend parser to allow for more generic extensions and keywords. In particular, parsing the `pyf` or signature file format consumed by F2PY. This would mean that SciPy can be directly transformed to the ASR representation without a fixed form parser. 
 
 This also involves adding nodes to the ASR itself.
 
-*Difficulty*: intermediate, 350 hours
-
 __Expected outcomes:__ LFortran's ASR is improved such that it can parse the `pyf` format consumed by F2PY.
 
 __Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ Intermediate, 350 hours
 
 __Mentors:__ Rohit Goswami ([@HaoZeke](https://github.com/HaoZeke))
 
@@ -286,9 +283,9 @@ serialised data (JSON) to be used by `fortls`.
 
 **Expected outcomes:** `fortls` will have completion and hover support for MPI.
 
-**Skills preferred:** Python, Fortran
+**Skills preferred:** Python programming and understanding of Fortran
 
-**Difficulty:** intermediate, 175 hours
+**Difficulty:** Intermediate, 175 hours
 
 **Mentors**:
 Giannis Nikiteas ([@gnikit](https://github.com/gnikit))
@@ -303,11 +300,11 @@ and the Folding Range request, which is used to provide collapsable scopes.
 
 - [fortls#56](https://github.com/fortran-lang/fortls/issues/56)
 
-**Expected outcomes:** `fortls` will support for semantic highlighting and collapsable scopes.
+**Expected outcomes:** `fortls` will serve for semantic highlighting and collapsable scopes requests.
 
-**Skills preferred:** Python, Fortran
+**Skills preferred:** Python programming and understanding of Fortran
 
-**Difficulty:** intermediate, 175 hours
+**Difficulty:** Intermediate, 175 hours
 
 **Mentors**:
 Giannis Nikiteas ([@gnikit](https://github.com/gnikit))
@@ -325,9 +322,9 @@ maintaining the explicit interfaces should be replaced with the use of
 
 **Expected outcomes:** `fortls` uses `pygls`' to define LSP interfaces, types and requests.
 
-**Skills preferred:** Python, Fortran
+**Skills preferred:** Python programming and understanding of the Language Server Protocol
 
-**Difficulty:** advanced, 350 hours
+**Difficulty:** Hard, 350 hours
 
 **Mentors**:
 Giannis Nikiteas ([@gnikit](https://github.com/gnikit))
@@ -342,9 +339,9 @@ the user's setup (venv, conda, system Python, etc.).
 
 **Expected outcomes:** Modern Fortran for VS Code will have a robust Python environment manager for installing and running third party tools.
 
-**Skills preferred:** Typescript, Python
+**Skills preferred:** Typescript, Python programming
 
-**Difficulty:** advanced, 175 hours
+**Difficulty:** Hard, 175 hours
 
 **Mentors**:
 Giannis Nikiteas ([@gnikit](https://github.com/gnikit))
@@ -362,9 +359,9 @@ integration and the necessary backend to communicate with `fpm`.
 **Expected outcomes:** Modern Fortran for VS Code will have a GUI integration
 with `fpm` to build and run projects, tests and examples.
 
-**Skills preferred:** Typescript, Fortran
+**Skills preferred:** Typescript, Fortran programming
 
-**Difficulty:** advanced, 350 hours
+**Difficulty:** Hard, 350 hours
 
 **Mentors**:
 Giannis Nikiteas ([@gnikit](https://github.com/gnikit))
@@ -391,7 +388,7 @@ The suite is not expected to be 100% complete by the end of the project, but sho
 
 __Skills preferred:__ Fortran programming, experience reading and interpreting the Fortran Standard, and writing tests
 
-__Difficulty:__ advanced, 350 hours
+__Difficulty:__ Hard, 350 hours
 
 __Mentors:__
 Damian Rouson ([@rouson](https://github.com/rouson)),
@@ -409,7 +406,7 @@ __Expected outcomes:__ Caffeine can be used to create images groups in execution
 
 __Skills preferred:__ Fortran and C programming
 
-__Difficulty:__ intermediate, 175 hours
+__Difficulty:__ Intermediate, 175 hours
 
 __Mentors:__ Damian Rouson ([@rouson](https://github.com/rouson))
 
@@ -422,9 +419,9 @@ fortran-lang/minpack in SciPy.
 
 __Expected outcomes:__ fortran-lang/minpack is incorporated into SciPy.
 
-__Skills preferred:__ Fortran-C interop, Python
+__Skills preferred:__ Fortran-C interop, Python programming
 
-__Difficulty:__ easy, 175 hours
+__Difficulty:__ Easy, 175 hours
 
 __Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
@@ -446,7 +443,7 @@ __Expected outcomes:__ Create an improved fastGPT implementation that is faster,
 
 __Skills preferred:__ Fortran, linear algebra
 
-__Difficulty:__ intermediate, 175 hours
+__Difficulty:__ Intermediate, 175 hours
 
 __Mentors:__
 Ondřej Čertík ([@certik](https://github.com/certik)),
@@ -462,7 +459,7 @@ __Expected outcomes:__ Design and implement classes for 2d graphics primitives, 
 
 __Skills preferred:__ Fortran, C, 2D graphics basics 
 
-__Difficulty:__ intermediate, 350 hours
+__Difficulty:__ Intermediate, 350 hours
 
 __Mentors:__
 Federico Perini ([@perazz](https://github.com/perazz))
