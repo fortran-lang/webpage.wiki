@@ -6,7 +6,7 @@ NOTE: Please update the Project Index if a project is added, removed or renamed.
 
 Welcome to the Fortran-Lang ideas page for contributors applying for Google Summer of Code (GSoC).
 If you are interested in applying for GSoC, see the
-[Contributor Instructions](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2023-Contributor-Instructions)
+[Contributor Instructions](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2024-Contributor-Instructions)
 for more information on how to apply.
 
 The list here is based on priorities identified by Fortran-Lang contributors and should inform you
