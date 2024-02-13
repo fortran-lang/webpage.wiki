@@ -1,3 +1,9 @@
+<!-- This comment is not visible to the final document.
+
+NOTE: Please update the Project Index if a project is added, removed or renamed.
+
+-->
+
 Welcome to the Fortran-Lang ideas page for contributors applying for Google Summer of Code (GSoC).
 If you are interested in applying for GSoC, see the
 [Contributor Instructions](https://github.com/fortran-lang/fortran-lang.org/wiki/GSoC-2023-Contributor-Instructions)
@@ -49,6 +55,7 @@ Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang
   - [Fortran Graphics Library](#fortran-graphics-library)
 
 -----
+
 ## Version Constraint Resolution (fpm)
 
 The current decentralized package system in fpm allows dependencies to be fetched via a git repository URL. As part of this, a git tag or commit can be given to require a specific version of a dependency. There is however no way of specifying version compatibility requirements (_e.g._ `>= 1.0.0, <2.0.0`) and no way to resolve such requirements across a dependency tree.
@@ -494,4 +501,4 @@ __Skills preferred:__ Fortran, C, 2D graphics basics
 __Difficulty:__ Intermediate, 350 hours
 
 __Mentors:__
-Federico Perini ([@perazz](https://github.com/perazz))
+Federico Perini ([@perazz](https://github.com/perazz))*
