@@ -38,7 +38,7 @@ Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang
 - LFortran
   - [Compiling SciPy with LFortran](#compiling-scipy-with-lfortran-lfortran)
   - [Compile benchmarking code written in Fortran with LFortran and improving LFortran's performance on these benchmarks](#compile-benchmarking-code-written-in-fortran-with-lfortran-and-improving-lfortrans-performance-on-these-benchmarks-lfortran)
-  - [Allow running Fortran in the browser](#allow-running-fortran-in-the-browser)
+  - [Allow running Fortran in the browser](#allow-running-fortran-in-the-browser-lfortran)
   - [Language Server](#language-server-lfortran)
   - [Parser + ASR (for F2PY)](#parser--asr-for-f2py-lfortran)
   - [Other LFortran ideas](#other-lfortran-ideas-lfortran)
