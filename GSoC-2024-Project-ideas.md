@@ -30,6 +30,7 @@ Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang
   - [Build Process Enhancements](#build-process-enhancements-fpm)
   - [Extended Testing Support](#extended-testing-support-fpm)
   - [Export build order and `compile_commands.json`](#export-build-order-and-compile_commandsjson-fpm)
+  - [Support of external third-party preprocessors](#support-of-external-third-party-preprocessors)
 - stdlib - Fortran Standard Library
   - [File system library](#file-system-library-stdlib)
   - [Library to work with OS processes](#library-to-work-with-os-processes-stdlib)
@@ -167,6 +168,38 @@ to being compatible with other build tools.
 
 **Mentors**:
 Giannis Nikiteas ([@gnikit](https://github.com/gnikit))
+
+## Support of external third-party preprocessors
+
+Adding support for external third-party preprocessors is important for fpm due to the additional flexibility they provide when building complex packages.
+In particular, the Fortran-lang [stdlib](https://github.com/fortran-lang/stdlib) project exploits the powerful [fypp](https://github.com/aradi/fypp) preprocessor for code generation and the support of fypp by fpm is required for stdlib to eventually be compatible as an fpm package.
+
+This project will require to:
+
+- Modify fpm to optionally invoke a third-party preprocessor before compiling sources;
+- Extend the current manifest syntax of fpm for defining preprocessor variables in a preprocessor-independent manner, if necessary;
+- Extend the current manifest syntax of fpm for specifying a third-party preprocessor and the corresponding file suffixes, if necessary;
+- Passe defined preprocessor variables to built-in preprocessors if necessary;
+
+Third-party preprocessors should be specified on a per-project basis, _i.e._ multiple preprocessors might be required, and fpm should be able to report useful errors for missing third-party preprocessors.
+
+__Related issues:__
+- [fpm#78](https://github.com/fortran-lang/fpm/issues/78): support for third-party preprocessors (_e.g._ fypp)
+- [fpm#308](https://github.com/fortran-lang/fpm/issues/308): Fortran-based smart code generation in fpm
+- [fpm#469](https://github.com/fortran-lang/fpm/issues/469): Source pre-processing prior to determining dependencies
+
+__Expected outcomes:__ fpm has a working preprocessing capability
+
+__Skills preferred:__ Fortran, C, or Python programming, experience using one or more preprocessors
+
+__Difficulty:__ easy, 175 hours
+
+__Mentors:__ 
+Laurence Kedward ([@lkedward](https://github.com/lkedward)),
+Milan Curcic ([@milancurcic](https://github.com/milancurcic)),
+Federico Perini ([@perazz](https://github.com/perazz)),
+Jeremie Vandenplas ([@jvdp1](https://github.com/jvdp1))
+
 
 ## File system library (stdlib)
 
