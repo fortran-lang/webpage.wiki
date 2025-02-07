@@ -96,16 +96,16 @@ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk)), Umashankar Sivakumar ([
 Fortran Package Manager (fpm) is pivotal for long-term Fortran success. This GSoC project aims to improve fpm’s build process by improving dependency detection, optimizing linking, implementing shared libraries, ensuring safe concurrent builds, and introducing external Makefile generation.
 
 The project will address the following tasks:
-1. **Dependency Detection**:
-     - Enhance fpm’s dependency detection to minimize rebuilds by parsing or hashing module/submodule files or parsing procedure interfaces in module files. fpm should not rebuild dependencies to a module whose public interface has not changed.
-2. **Linking Optimization:**
-     - Replace one-liner linking with static libraries to prevent line buffer overflow in Windows builds.
-3. **Shared Library Implementation:**
-     - Introduce support for shared library targets for project flexibility.
-4. **Safe Concurrent Builds:**
-     - Implement file locking for safe concurrent invocations, especially during OpenMP builds, to prevent data corruption.
-5. **External Makefile Generation:**
+1. **Custom flags and configurations**
+     - Implement custom and compiler-dependent flags, and configurations 
+2. **External build system Generation:**
      - Enable generation of external Makefiles akin to `cmake -G` for advanced project configuration.
+3. **Linking Optimization:**
+     - Replace one-liner linking with static libraries to prevent line buffer overflow in Windows builds.
+4. **Shared Library Implementation:**
+     - Introduce support for shared library targets for project flexibility.
+5. **Dependency Detection**:
+     - Enhance fpm’s dependency detection to minimize rebuilds by parsing or hashing module/submodule files or parsing procedure interfaces in module files. fpm should not rebuild dependencies to a module whose public interface has not changed.
 
 __Expected Outcomes__:
 * Enhanced dependency tracking and reduced rebuild times.
@@ -244,16 +244,15 @@ __Mentors:__ Sebastian Ehlert ([@awvwgk](https://github.com/awvwgk))
 
 ## Linear algebra and sparse matrices (stdlib)
 
-Implementing a standardized API for procedures to handle sparse matrices and linear algebra operations. The API should contain the well known formats COO, CSR and optionally include also CSC, ELLPACK and DIA.
-A hierarchical architecture shall be chosen such that non-OO low-level API and high level OO API can can be easily implemented, tested and extended.
+Improve dense and sparse linear algebra APIs in the Fortran Standard Library. 
 
-The API development should closely follow the developements on dense [linear algebra](https://fortran-lang.discourse.group/t/linear-algebra-support-in-stdlib/6917) in order to keep a coherent interface for sparse and dense matrices.
+The API development should closely follow the developements on dense [linear algebra](https://stdlib.fortran-lang.org/page/specs/stdlib_linalg.html) in order to keep a coherent interface for sparse and dense matrices.
 
-__Related issue__: [#38](https://github.com/fortran-lang/stdlib/issues/38) [749](https://github.com/fortran-lang/stdlib/issues/749)
+__Related issue__: [#931](https://github.com/fortran-lang/stdlib/issues/931) [#930](https://github.com/fortran-lang/stdlib/issues/930) [#910](https://github.com/fortran-lang/stdlib/issues/910) [#898](https://github.com/fortran-lang/stdlib/issues/898) [#891](https://github.com/fortran-lang/stdlib/issues/891)
 
-__WIP implementations__: [#189](https://github.com/fortran-lang/stdlib/pull/189) [#760](https://github.com/fortran-lang/stdlib/pull/760) [FSPARSE](https://github.com/jalvesz/FSPARSE)
+__WIP implementations__: [#915](https://github.com/fortran-lang/stdlib/pull/915) [#844](https://github.com/fortran-lang/stdlib/pull/844) [FSPARSE](https://github.com/jalvesz/FSPARSE)
 
-__Expected outcomes:__ Implemented sparse matrix functionality in the `stdlib_linalg` module
+__Expected outcomes:__ Improved linear algebra and sparse matrix functionality in the `stdlib_linalg` module
 
 __Skills preferred:__ Fortran programming, understanding of linear algebra
 
