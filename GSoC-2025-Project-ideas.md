@@ -248,7 +248,7 @@ Improve dense and sparse linear algebra APIs in the Fortran Standard Library.
 
 The API development should closely follow the developements on dense [linear algebra](https://stdlib.fortran-lang.org/page/specs/stdlib_linalg.html) in order to keep a coherent interface for sparse and dense matrices.
 
-__Related issue__: [#931](https://github.com/fortran-lang/stdlib/issues/931) [#930](https://github.com/fortran-lang/stdlib/issues/930) [#910](https://github.com/fortran-lang/stdlib/issues/910) [#898](https://github.com/fortran-lang/stdlib/issues/898) [#891](https://github.com/fortran-lang/stdlib/issues/891)
+__Related issue__: [#931](https://github.com/fortran-lang/stdlib/issues/931) [#930](https://github.com/fortran-lang/stdlib/issues/930) [#910](https://github.com/fortran-lang/stdlib/issues/910) [#898](https://github.com/fortran-lang/stdlib/issues/898) [#891](https://github.com/fortran-lang/stdlib/issues/891) [#763](https://github.com/fortran-lang/stdlib/issues/763) [#934](https://github.com/fortran-lang/stdlib/issues/934)
 
 __WIP implementations__: [#915](https://github.com/fortran-lang/stdlib/pull/915) [#844](https://github.com/fortran-lang/stdlib/pull/844) [FSPARSE](https://github.com/jalvesz/FSPARSE)
 
