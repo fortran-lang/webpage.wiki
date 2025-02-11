@@ -37,8 +37,9 @@ Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang
   - [Linear algebra and sparse matrices](#linear-algebra-and-sparse-matrices-stdlib)
   - [String to number conversion](#string-to-number-conversion-stdlib)
 - LFortran
-  - [Compiling SciPy with LFortran](#compiling-scipy-with-lfortran-lfortran)
+  - [Compile any Fortran code](#compile-any-fortran-code-LFortran)
   - [Compile benchmarking code written in Fortran with LFortran and improving LFortran's performance on these benchmarks](#compile-benchmarking-code-written-in-fortran-with-lfortran-and-improving-lfortrans-performance-on-these-benchmarks-lfortran)
+  - [Compiling SciPy with LFortran](#compiling-scipy-with-lfortran-lfortran)
   - [Allow running Fortran in the browser](#allow-running-fortran-in-the-browser-lfortran)
   - [Language Server](#language-server-lfortran)
   - [Parser + ASR (for F2PY)](#parser--asr-for-f2py-lfortran)
