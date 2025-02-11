@@ -306,7 +306,40 @@ __Difficulty:__ intermediate/hard, 350 hours
 
 **Mentors** - Gagandeep Singh (Github - [@czgdp1807](https://github.com/czgdp1807))
 
-## Compiling SciPy with LFortran (LFortran)
+
+## Compile any Fortran code
+
+The primary goal is to compile as many codes as possible. We have identified and listed those at [label:code-to-be-compiled](https://github.com/lfortran/lfortran/labels/Code%20to%20be%20Compiled). 
+
+This project aims to pick up a code and get it compiled to ASR, then to LLVM, binary and assure that values align with GFortran (or other Fortran compilers). We can have several of these projects at the same time.
+
+__Expected outcomes:__ LFortran can compile chosen code.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate/hard, 350 hours
+
+**Mentors** - Pranav Goswami
+
+
+## Compile benchmarking code written in Fortran with LFortran and improving LFortran's performance on these benchmarks
+
+https://benchmarksgame-team.pages.debian.net/benchmarksgame/fastest/fortran.html contains all the benchmark codes written for various problems such as `n-body`, `sepctral norm`, `mandelbrot`. The workflow would involve first doing bug fixes to compile the code (modifying the input code would be okay) with LFortran and producing correct outputs. Then, improving LFortran to perform better or equivalent to other Fortran compilers such as GFortran.
+
+`n-body` already compiles with workarounds with LFortran main. See, https://github.com/lfortran/lfortran/pull/1213. More work needs to be done for other benchmark codes. 
+
+
+__Expected outcomes:__ LFortran can compile as many benchmark codes as possible. Performing better than other compilers would be an additional plus.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate/hard, 350 hours
+
+**Mentors** - Gagandeep Singh (Github - [@czgdp1807](https://github.com/czgdp1807))
+
+
+
+## Compiling SciPy with LFortran
 
 Currently LFortran compiles about 60% of all SciPy Fortran packages and can parse all the Fortran source code in SciPy. The goal of this project is to compile the rest of them. This project involves implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
 
@@ -318,9 +351,22 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate, 350 hours
 
-**Mentors** - Ondřej Čertík ([@certik](https://github.com/certik))
+**Mentors** - Ondřej Čertík, Pranav Goswami
 
-## Allow running Fortran in the browser (LFortran)
+## Compiling LAPACK with LFortran
+
+Progressing towards beta we need to compile as much of the LAPACK routines as possible. The goal of this project is to compile LAPACK Fortran codes. It involves implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
+
+__Expected outcomes:__ LFortran can compile all code in LAPACK.
+
+__Skills preferred:__ Fortran and C++ programming
+
+__Difficulty:__ intermediate, 350 hours
+
+**Mentors** - Ondřej Čertík, Pranav Goswami
+
+
+## Allow running Fortran in the browser
 
 We have LFortran running in the browser using WASM here: https://dev.lfortran.org/, the goal of this project would be to improve the user interface. Here is a list of issues that the project can work on fixing: https://github.com/lfortran/lcompilers_frontend/issues
 
@@ -333,34 +379,36 @@ __Difficulty:__ intermediate, 350 hours
 
 **Mentors** - Ondřej Čertík
 
-## Language Server (LFortran)
 
-This project would be used to first serialize the ASR and then use it within a language server.
+## Other High Priority Ideas
 
-__Expected outcomes:__ LFortran can be used as a Fortran language server that can be used in other software such as source code editors and IDEs.
-
-__Skills preferred:__ Fortran and C++ programming
+* Anything from this list: https://github.com/lfortran/lfortran/issues/3806
 
 __Difficulty:__ intermediate, 350 hours
 
 __Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
 
-## Parser + ASR (for F2PY) (LFortran)
-Enhance the frontend parser to allow for more generic extensions and keywords. In particular, parsing the `pyf` or signature file format consumed by F2PY. This would mean that SciPy can be directly transformed to the ASR representation without a fixed form parser. 
+## Implementation of features on the ASR and LLVM level
 
-This also involves adding nodes to the ASR itself.
+The roadmap https://gitlab.com/lfortran/lfortran/-/issues/272 issue contains a list of Fortran features that we want implemented. Each feature should be implemented at the ASR level and in the LLVM backend to be complete. If AST is missing for a given feature, then it has to be implemented also.
 
-__Difficulty:__ intermediate, 350 hours
+Here you can pick a feature or a set of features from the list and propose it as a GSoC project. In other words, this project idea can accommodate multiple student projects.
 
-__Expected outcomes:__ LFortran's ASR is improved such that it can parse the `pyf` format consumed by F2PY.
+List of resources for more information and background:
 
-__Skills preferred:__ Fortran and C++ programming
+* [ASR.asdl](https://gitlab.com/lfortran/lfortran/-/blob/0391231553932e7df230c7c88bc05528d5348f85/grammar/ASR.asdl), the comment at the top explains the design motivation
+* [asr_to_llvm.cpp](https://gitlab.com/lfortran/lfortran/-/blob/0391231553932e7df230c7c88bc05528d5348f85/src/lfortran/codegen/asr_to_llvm.cpp) is the LLVM backend
+* [ast_to_asr.cpp](https://gitlab.com/lfortran/lfortran/-/blob/0391231553932e7df230c7c88bc05528d5348f85/src/lfortran/semantics/ast_to_asr.cpp) is the AST -> ASR conversion where all semantics checks are being done and compiler errors reported to the user
+* [Developer Tutorial](https://docs.lfortran.org/developer_tutorial)
 
-__Mentors:__ Rohit Goswami ([@HaoZeke](https://github.com/HaoZeke))
+If you have any questions, please do not hesitate to ask, we can discuss or provide more details.
+
+__Mentors:__
+Ondrej Certik ([@certik](https://github.com/certik))
 
 ## Other LFortran ideas (LFortran)
 
-More LFortran project ideas for GSoC can be found at: <https://github.com/lfortran/lfortran/wiki/GSoC-2024-Ideas>
+More LFortran project ideas for GSoC can be found at: <https://github.com/lfortran/lfortran/wiki/GSoC-2025-Ideas>
 
 ## MPI support (fortls)
 
