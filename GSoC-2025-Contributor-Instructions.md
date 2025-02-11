@@ -2,7 +2,7 @@
 
 <!-- TODO: edit Disoucse GSoC-2024 link -->
 
-1. Join the [Fortran-Lang Discourse](https://fortran-lang.discourse.group/) and introduce yourself using the [#GSoC-2024](https://fortran-lang.discourse.group/c/gsoc-2023/21) tag.
+1. Join the [Fortran-Lang Discourse](https://fortran-lang.discourse.group/) and introduce yourself using the [#GSoC-2025](https://fortran-lang.discourse.group/c/gsoc-2023/21) tag.
 
    - The discourse is a great place to get to know the community and for us to get to know you.
    - Importantly, you can ask questions about your project idea and application, and get feedback from the community
@@ -12,23 +12,23 @@
      - any particular algorithmic interests or experience you have;
      - any other relevant information (_e.g._ geographic location, native language).
 
-2. Have a look at the Fortran-Lang and affiliated projects and familiarise yourself with their contributor guides
+2. Have a look at the Fortran-Lang and affiliated projects and familiarize yourself with their contributor guides
 
    - [Fortran Standard Library (stdlib)](https://github.com/fortran-lang/stdlib)
    - [Fortran Package Manager (fpm)](https://github.com/fortran-lang/fpm)
+   - [LFortran](https://lfortran.org/)
    - [Fortran Language Server (fortls)](https://github.com/fortran-lang/fortls)
    - [Modern Fortran for Visual Studio Code](https://github.com/fortran-lang/vscode-fortran-support)
    - [Fortran Playground](https://github.com/fortran-lang/playground)
    - [Fortran website](https://github.com/fortran-lang/webpage)
-   - [LFortran](https://lfortran.org/)
    - [fftpack](https://github.com/fortran-lang/fftpack)
    - [minpack](https://github.com/fortran-lang/minpack)
 
-3. Review the [project ideas](https://github.com/fortran-lang/webpage/wiki/GSoC-2024-Project-ideas) page and look for any projects that interest you.
+3. Review the [project ideas](https://github.com/fortran-lang/webpage/wiki/GSoC-2025-Project-ideas) page and look for any projects that interest you.
 
 4. Create a GitHub account if you don't have one and submit at least one patch to a Fortran-Lang project alongside your application. See [patch requirement](#patch-requirement) for more details.
 
-5. Develop your application and submit it to Google by **the deadline April 2 - 18:00 UTC**. See [application template](#student-application-template) for more details.
+5. Develop your application and submit it to Google by **the deadline April 8 - 18:00 UTC**. See [application template](#student-application-template) for more details.
 
 ## GSoC Contributor application template
 
@@ -54,9 +54,9 @@ Submit at least one pull request into any of the following repositories:
 
 - [fpm](https://github.com/fortran-lang/fpm)
 - [stdlib](https://github.com/fortran-lang/stdlib)
+- [LFortran](https://github.com/lfortran/lfortran)
 - [fortls](https://github.com/fortran-lang/fortls)
 - [vscode-fortran-support](https://github.com/fortran-lang/vscode-fortran-support)
-- [LFortran](https://github.com/lfortran/lfortran)
 - [fftpack](https://github.com/fortran-lang/fftpack)
 - [minpack](https://github.com/fortran-lang/minpack)
 - [test-drive](https://github.com/fortran-lang/test-drive)
