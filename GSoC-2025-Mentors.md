@@ -17,3 +17,4 @@ Mentor list for [GSoC 2025](https://github.com/fortran-lang/webpage/wiki/GSoC-20
 * Jeremie Vandenplas ([GitHub](https://github.com/jvdp1))([Email](mailto:jeremie.vandenplas@gmail.com))
 * Minh Dao ([GitHub](https://github.com/minhqdao))([Email](mailto:hello@minhdao.de))
 * Arteev Raina ([Github](https://github.com/arteevraina))([Email](mailto:arteevraina@gmail.com))
+* Pranav Goswami ([Github](https://github.com/pranavchiku))([Email](mailto:pranavchiku11@gmail.com))
