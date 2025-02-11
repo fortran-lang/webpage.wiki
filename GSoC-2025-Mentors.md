@@ -1,3 +1,5 @@
+Mentor list for [GSoC 2025](https://github.com/fortran-lang/webpage/wiki/GSoC-2025-Project-ideas):
+
 * Jose Alves  ([GitHub](https://github.com/jalvesz)) ([Email](mailto:alves.z@gmail.com))
 * Carl Burkert ([GitHub](https://github.com/carltoffel)) ([Email](mailto:carl.burkert@posteo.de))
 * Ondřej Čertík ([Github](https://github.com/certik)) ([Email](mailto:ondrej@certik.us))
