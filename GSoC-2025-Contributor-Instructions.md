@@ -59,7 +59,6 @@ Submit at least one pull request into any of the following repositories:
 - [fftpack](https://github.com/fortran-lang/fftpack)
 - [minpack](https://github.com/fortran-lang/minpack)
 - [test-drive](https://github.com/fortran-lang/test-drive)
-- [playground](https://github.com/fortran-lang/playground)
 
 To do so, create a GitHub account if you don't have one already, fork the repository, clone it using git onto your local computer, add your modification to the code, commit, push into your fork, and create a pull request. We will review it; please respond to reviews. The pull request must be merged. List all your pull requests (merged and open) in your application. If you have contributed to any of the projects before, please list that as well.
 
