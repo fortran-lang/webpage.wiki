@@ -307,7 +307,7 @@ __Difficulty:__ intermediate/hard, 350 hours
 **Mentors** - Gagandeep Singh (Github - [@czgdp1807](https://github.com/czgdp1807))
 
 
-## Compile any Fortran code
+## Compile any Fortran code (LFortran)
 
 The primary goal is to compile as many codes as possible. We have identified and listed those at [label:code-to-be-compiled](https://github.com/lfortran/lfortran/labels/Code%20to%20be%20Compiled). 
 
@@ -321,25 +321,7 @@ __Difficulty:__ intermediate/hard, 350 hours
 
 **Mentors** - Pranav Goswami
 
-
-## Compile benchmarking code written in Fortran with LFortran and improving LFortran's performance on these benchmarks
-
-https://benchmarksgame-team.pages.debian.net/benchmarksgame/fastest/fortran.html contains all the benchmark codes written for various problems such as `n-body`, `sepctral norm`, `mandelbrot`. The workflow would involve first doing bug fixes to compile the code (modifying the input code would be okay) with LFortran and producing correct outputs. Then, improving LFortran to perform better or equivalent to other Fortran compilers such as GFortran.
-
-`n-body` already compiles with workarounds with LFortran main. See, https://github.com/lfortran/lfortran/pull/1213. More work needs to be done for other benchmark codes. 
-
-
-__Expected outcomes:__ LFortran can compile as many benchmark codes as possible. Performing better than other compilers would be an additional plus.
-
-__Skills preferred:__ Fortran and C++ programming
-
-__Difficulty:__ intermediate/hard, 350 hours
-
-**Mentors** - Gagandeep Singh (Github - [@czgdp1807](https://github.com/czgdp1807))
-
-
-
-## Compiling SciPy with LFortran
+## Compiling SciPy with LFortran (LFortran)
 
 Currently LFortran compiles about 60% of all SciPy Fortran packages and can parse all the Fortran source code in SciPy. The goal of this project is to compile the rest of them. This project involves implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
 
@@ -353,7 +335,7 @@ __Difficulty:__ intermediate, 350 hours
 
 **Mentors** - Ondřej Čertík, Pranav Goswami
 
-## Compiling LAPACK with LFortran
+## Compiling LAPACK with LFortran (LFortran)
 
 Progressing towards beta we need to compile as much of the LAPACK routines as possible. The goal of this project is to compile LAPACK Fortran codes. It involves implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
 
@@ -366,7 +348,7 @@ __Difficulty:__ intermediate, 350 hours
 **Mentors** - Ondřej Čertík, Pranav Goswami
 
 
-## Allow running Fortran in the browser
+## Allow running Fortran in the browser (LFortran)
 
 We have LFortran running in the browser using WASM here: https://dev.lfortran.org/, the goal of this project would be to improve the user interface. Here is a list of issues that the project can work on fixing: https://github.com/lfortran/lcompilers_frontend/issues
 
@@ -380,7 +362,7 @@ __Difficulty:__ intermediate, 350 hours
 **Mentors** - Ondřej Čertík
 
 
-## Other High Priority Ideas
+## Other High Priority Ideas (LFortran)
 
 * Anything from this list: https://github.com/lfortran/lfortran/issues/3806
 
