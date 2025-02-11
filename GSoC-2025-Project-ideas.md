@@ -40,9 +40,9 @@ Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang
   - [Compile any Fortran code](#compile-any-fortran-code-LFortran)
   - [Compile benchmarking code written in Fortran with LFortran and improving LFortran's performance on these benchmarks](#compile-benchmarking-code-written-in-fortran-with-lfortran-and-improving-lfortrans-performance-on-these-benchmarks-lfortran)
   - [Compiling SciPy with LFortran](#compiling-scipy-with-lfortran-lfortran)
+  - [Compiling LAPACK with LFortran](#compiling-lapack-with-lfortran-lfortran)
   - [Allow running Fortran in the browser](#allow-running-fortran-in-the-browser-lfortran)
-  - [Language Server](#language-server-lfortran)
-  - [Parser + ASR (for F2PY)](#parser--asr-for-f2py-lfortran)
+  - [Implementation of features on the ASR and LLVM level](#Implementation-of-features-on-the-ASR-and-LLVM-level-lfortran)
   - [Other LFortran ideas](#other-lfortran-ideas-lfortran)
 - fortls - Fortran Language Server
   - [MPI support](#mpi-support-fortls)
@@ -363,15 +363,7 @@ __Difficulty:__ intermediate, 350 hours
 **Mentors** - Ondřej Čertík
 
 
-## Other High Priority Ideas (LFortran)
-
-* Anything from this list: https://github.com/lfortran/lfortran/issues/3806
-
-__Difficulty:__ intermediate, 350 hours
-
-__Mentors:__ Ondřej Čertík ([@certik](https://github.com/certik))
-
-## Implementation of features on the ASR and LLVM level
+## Implementation of features on the ASR and LLVM level (LFortran)
 
 The roadmap https://gitlab.com/lfortran/lfortran/-/issues/272 issue contains a list of Fortran features that we want implemented. Each feature should be implemented at the ASR level and in the LLVM backend to be complete. If AST is missing for a given feature, then it has to be implemented also.
 
