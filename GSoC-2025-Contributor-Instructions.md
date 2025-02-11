@@ -19,7 +19,6 @@
    - [LFortran](https://lfortran.org/)
    - [Fortran Language Server (fortls)](https://github.com/fortran-lang/fortls)
    - [Modern Fortran for Visual Studio Code](https://github.com/fortran-lang/vscode-fortran-support)
-   - [Fortran Playground](https://github.com/fortran-lang/playground)
    - [Fortran website](https://github.com/fortran-lang/webpage)
    - [fftpack](https://github.com/fortran-lang/fftpack)
    - [minpack](https://github.com/fortran-lang/minpack)
