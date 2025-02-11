@@ -2,7 +2,7 @@
 
 <!-- TODO: edit Disoucse GSoC-2024 link -->
 
-1. Join the [Fortran-Lang Discourse](https://fortran-lang.discourse.group/) and introduce yourself using the [#GSoC-2025](https://fortran-lang.discourse.group/c/gsoc-2023/21) tag.
+1. Join the [Fortran-Lang Discourse](https://fortran-lang.discourse.group/) and introduce yourself using the [#GSoC-2025](https://fortran-lang.discourse.group/c/project/gsoc-2025/30) tag.
 
    - The discourse is a great place to get to know the community and for us to get to know you.
    - Importantly, you can ask questions about your project idea and application, and get feedback from the community
