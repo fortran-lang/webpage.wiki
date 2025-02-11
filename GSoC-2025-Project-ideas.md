@@ -11,7 +11,7 @@ for more information on how to apply.
 
 The list here is based on priorities identified by Fortran-Lang contributors and should inform you
 about the state and direction of each project. If you are interested in an idea on this page, please
-contact us on our [Discourse](https://fortran-lang.discourse.group/c/gsoc-2023)
+contact us on our [Discourse](https://fortran-lang.discourse.group/c/gsoc-2025)
 to ask any questions and get the latest information about the project idea.
 Please read the existing discussion(s) in any linked issues.
 
