@@ -18,3 +18,4 @@ Mentor list for [GSoC 2025](https://github.com/fortran-lang/webpage/wiki/GSoC-20
 * Minh Dao ([GitHub](https://github.com/minhqdao))([Email](mailto:hello@minhdao.de))
 * Arteev Raina ([Github](https://github.com/arteevraina))([Email](mailto:arteevraina@gmail.com))
 * Pranav Goswami ([Github](https://github.com/pranavchiku))([Email](mailto:pranavchiku11@gmail.com))
+* Ivan Pribec ([Github](https://github.com/ivan-pi)) ([Email](mailto:ivan.pribec@gmail.com))
