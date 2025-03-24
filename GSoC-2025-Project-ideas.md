@@ -615,4 +615,4 @@ To this end, it will be evaluated whether an extension of bfort, the use of anot
 
 **Difficulty**: Intermediate, 350 hours
 
-**Mentors**: Martin Diehl ([@MarDiehl](https://github.com/MarDiehl))
+**Mentors**: Martin Diehl ([@MarDiehl](https://github.com/MarDiehl)), Ivan Pribec ([@ivan-pi](https://github.com/ivan-pi))
