@@ -30,6 +30,12 @@ The following list corresponds to key issues that some of the members of the com
 * Linalg: Link to external high-performance libraries https://github.com/fortran-lang/stdlib/issues/934 https://github.com/fortran-lang/stdlib/pull/844
 * CI/CD: add tooling for improved code quality https://github.com/fortran-lang/stdlib/issues/937 https://github.com/fortran-lang/stdlib/issues/944
 
+## LFortran
+
+* Get LFortran to beta quality, meaning it is expected to work on most codes
+  * All Fortran 2023 support, excluding coarrays
+  * See the issue https://github.com/lfortran/lfortran/issues/3806 for more details
+
 ## Tooling
 * VSCode+Modern Fortran+fpm : enable quick start with debuging
 * fix configuration/installation problems of fortls and VSCode plugin --> LFortran LSP Server
