@@ -34,6 +34,7 @@ The following list corresponds to key issues that some of the members of the com
 
 * Get LFortran to beta quality, meaning it is expected to work on most codes
   * All Fortran 2023 support, excluding coarrays
+  * Compile to a binary, as well as working interactively in Jupyter
   * See the issue https://github.com/lfortran/lfortran/issues/3806 for more details
 
 ## Tooling
