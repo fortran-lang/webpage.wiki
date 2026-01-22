@@ -21,9 +21,9 @@ Please familiarize yourself with each repository before exploring the ideas here
 We are not limited to the project ideas listed on this page.
 If you have your own project idea that is not listed here, let us know.
 
-Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang/webpage/wiki/GSoC-2025-Mentors)
+Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang/webpage/wiki/GSoC-2026-Mentors)
 
-## Project Index
+## [[TBD]] Project Index
 
 - fpm - Fortran Package Manager
   - [Version Constraint Resolution](#version-constraint-resolution-fpm)
