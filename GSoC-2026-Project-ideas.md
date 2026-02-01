@@ -38,9 +38,8 @@ Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang
   - [String to number conversion](#string-to-number-conversion-stdlib)
 - LFortran
   - [Compile any Fortran code](#compile-any-fortran-code-LFortran)
+  - [Compile neural-fortran using LFortran](#compile-neural-fortran-using-LFortran)
   - [Compile benchmarking code written in Fortran with LFortran and improving LFortran's performance on these benchmarks](#compile-benchmarking-code-written-in-fortran-with-lfortran-and-improving-lfortrans-performance-on-these-benchmarks-lfortran)
-  - [Compiling SciPy with LFortran](#compiling-scipy-with-lfortran-lfortran)
-  - [Compiling LAPACK with LFortran](#compiling-lapack-with-lfortran-lfortran)
   - [Allow running Fortran in the browser](#allow-running-fortran-in-the-browser-lfortran)
   - [Implementation of features on the ASR and LLVM level](#Implementation-of-features-on-the-ASR-and-LLVM-level-lfortran)
   - [Other LFortran ideas](#other-lfortran-ideas-lfortran)
