@@ -6,12 +6,12 @@ NOTE: Please update the Project Index if a project is added, removed or renamed.
 
 Welcome to the Fortran-Lang ideas page for contributors applying for Google Summer of Code (GSoC).
 If you are interested in applying for GSoC, see the
-[Contributor Instructions](https://github.com/fortran-lang/webpage/wiki/GSoC-2025-Contributor-Instructions)
+[Contributor Instructions](https://github.com/fortran-lang/webpage/wiki/GSoC‐2026‐Contributor‐Instructions)
 for more information on how to apply.
 
 The list here is based on priorities identified by Fortran-Lang contributors and should inform you
 about the state and direction of each project. If you are interested in an idea on this page, please
-contact us on our [Discourse](https://fortran-lang.discourse.group/c/project/gsoc-2025/30)
+contact us on our [Discourse](https://fortran-lang.discourse.group/t/google-summer-of-code-2026/10674/2)
 to ask any questions and get the latest information about the project idea.
 Please read the existing discussion(s) in any linked issues.
 
@@ -23,7 +23,7 @@ If you have your own project idea that is not listed here, let us know.
 
 Contacts for prospective mentors: [Mentors list](https://github.com/fortran-lang/webpage/wiki/GSoC-2026-Mentors)
 
-## [[TBD]] Project Index
+## Project Index
 
 - fpm - Fortran Package Manager
   - [Version Constraint Resolution](#version-constraint-resolution-fpm)
@@ -305,7 +305,7 @@ __Skills preferred:__ Fortran and C++ programming
 
 __Difficulty:__ intermediate/hard, 350 hours
 
-**Mentors** - Gagandeep Singh (Github - [@czgdp1807](https://github.com/czgdp1807))
+**Mentors** - Ondřej Čertík
 
 
 ## Compile any Fortran code (LFortran)
@@ -322,31 +322,17 @@ __Difficulty:__ intermediate/hard, 350 hours
 
 **Mentors** - Pranav Goswami
 
-## Compiling SciPy with LFortran (LFortran)
+## Compile `neural-fortran` using LFortran
 
-Currently LFortran compiles about 60% of all SciPy Fortran packages and can parse all the Fortran source code in SciPy. The goal of this project is to compile the rest of them. This project involves implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
+Currently LFortran compiles 14% of `neural-fortran`. It is a parallel framework for deep learning. 
 
-Being able to compile SciPy with LFortran would make a huge impact on both LFortran and SciPy.
-
-__Expected outcomes:__ LFortran can compile all Fortran code in SciPy.
+__Expected outcomes:__ LFortran can compile `neural-fortran` code.
 
 __Skills preferred:__ Fortran and C++ programming
 
-__Difficulty:__ intermediate, 350 hours
+__Difficulty:__ intermediate/hard, 350 hours
 
-**Mentors** - Ondřej Čertík, Pranav Goswami
-
-## Compiling LAPACK with LFortran (LFortran)
-
-Progressing towards beta we need to compile as much of the LAPACK routines as possible. The goal of this project is to compile LAPACK Fortran codes. It involves implementing the rest of the semantics that is needed to compile the Fortran files with LFortran.
-
-__Expected outcomes:__ LFortran can compile all code in LAPACK.
-
-__Skills preferred:__ Fortran and C++ programming
-
-__Difficulty:__ intermediate, 350 hours
-
-**Mentors** - Ondřej Čertík, Pranav Goswami
+**Mentors** - Pranav Goswami
 
 
 ## Allow running Fortran in the browser (LFortran)
@@ -383,7 +369,7 @@ Ondrej Certik ([@certik](https://github.com/certik))
 
 ## Other LFortran ideas (LFortran)
 
-More LFortran project ideas for GSoC can be found at: <https://github.com/lfortran/lfortran/wiki/GSoC-2025-Ideas>
+More LFortran project ideas for GSoC can be found at: <https://github.com/lfortran/lfortran/wiki/GSoC-2026-Ideas>
 
 ## MPI support (fortls)
 
